@@ -32,6 +32,8 @@ Deal Desk is a paid download with step by step setup. It needs a Mac and Claude.
 
 **[Get it on Stan Store](https://stan.store/builtxzero/p/deal-desk-your-brand-deal-manager)**
 
+Just want a free tracker? Try **[Deal Desk Lite](https://builtxzero.github.io/deal-desk-lite/)**: track every deal from pitched to paid and copy ready-to-send brand emails, free in your browser. No AI, no sign up.
+
 Screenshots show sample data.
 
 Informational only. Results vary and depend on your effort and many other factors. Nothing here is a promise of income.
