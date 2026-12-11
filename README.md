@@ -30,7 +30,7 @@ Deal Desk runs on your Mac and works your brand deal inbox for you. It reads bra
 
 Deal Desk is a paid download with step by step setup. It needs a Mac and Claude.
 
-**[Get it on Stan Store](STAN_LINK)**
+**[Get it on Stan Store](https://stan.store/builtxzero/p/deal-desk-your-brand-deal-manager)**
 
 Screenshots show sample data.
 
